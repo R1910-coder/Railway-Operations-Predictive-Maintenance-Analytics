@@ -1,0 +1,21 @@
+train_id,region,train_type,train_age_years,risk_score,failure_type,failure_severity,maintenance_required,last_maintenance_days,delay_minutes
+33,Eastern Railway,Passenger,26,100.0,Signal Failure,Low,1,320,15.9
+3965,Western Railway,Express,31,100.0,Track Defect,Low,0,304,4.6
+61287,Northern Railway,Passenger,32,100.0,Track Defect,Critical,1,337,8.0
+3980,South Central Railway,Freight,30,100.0,Track Defect,Low,0,360,39.4
+61128,Western Railway,Passenger,23,100.0,Wheel Defect,Low,1,347,24.7
+61490,Southern Railway,Passenger,31,100.0,Track Defect,Low,0,311,8.1
+61501,Northern Railway,Passenger,32,100.0,Bearing Failure,Low,1,213,10.7
+27147,South Central Railway,Passenger,31,100.0,Track Defect,Low,1,289,8.5
+86837,Western Railway,Metro,32,100.0,Brake Failure,High,1,205,9.2
+27117,South Central Railway,Express,26,100.0,Track Defect,Low,0,320,12.5
+27054,Western Railway,Express,34,100.0,Track Defect,Medium,1,324,0.9
+27035,Southern Railway,Passenger,34,100.0,Track Defect,Low,0,248,9.8
+27008,South Central Railway,Passenger,33,100.0,Track Defect,Low,1,355,54.6
+26988,Eastern Railway,Freight,22,100.0,Track Defect,Low,0,329,5.9
+26654,Northern Railway,Passenger,31,100.0,Track Defect,Low,1,323,15.0
+98000,Northern Railway,Passenger,34,100.0,Track Defect,Low,1,277,4.8
+61065,Central Railway,Passenger,29,100.0,Track Defect,Low,0,311,9.4
+4123,Central Railway,Freight,33,100.0,Track Defect,Low,1,307,11.6
+97987,Central Railway,Express,26,100.0,Track Defect,High,1,359,10.8
+4148,Central Railway,Passenger,18,100.0,Track Defect,Low,0,360,5.5
